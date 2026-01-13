@@ -1,0 +1,28 @@
+# Core data processing and analysis libraries
+pandas>=2.0.0          # Data manipulation and analysis - primary tool for handling CSV data and DataFrames
+numpy>=1.24.0           # Numerical computing - supports pandas operations and mathematical calculations
+
+# Jupyter notebook environment
+jupyter>=1.0.0          # Interactive notebook environment for data exploration and analysis
+ipykernel>=6.0.0        # Jupyter kernel for Python - enables running Python code in notebooks
+
+# Data validation and quality checking
+cerberus>=1.3.4         # Schema validation library - for defining and validating data quality rules
+jsonschema>=4.0.0       # JSON schema validation - for configuration file validation
+
+# Date and time handling
+python-dateutil>=2.8.0  # Enhanced date parsing and manipulation - handles various date formats in the data
+
+# Optional: Enhanced data analysis and visualization
+matplotlib>=3.6.0       # Basic plotting and visualization - for creating charts of data quality metrics
+seaborn>=0.12.0         # Statistical data visualization - for advanced data quality reporting
+
+# Optional: Configuration management
+pyyaml>=6.0             # YAML file parsing - for storing rule configurations in readable format
+# Streamlit web application framework
+streamlit>=1.28.0        # Web app framework for creating interactive data applications
+plotly>=5.15.0           # Interactive plotting library for charts and visualizations
+
+# File handling for Excel files
+openpyxl>=3.1.0          # Excel file reading and writing support
+xlrd>=2.0.0              # Excel file reading support for older formats

@@ -1,0 +1,31 @@
+project_id,project_name,country,region,industry,project_type,status,capacity,capacity_unit,investment_usd_millions,start_date,completion_date,duration_months,company,probability_percent,last_updated,reviewer_notes
+PRJ001,Ningbo Petrochemical Expansion,China,Asia,Petrochemicals,Expansion,Under Construction,500000,tonnes/year,850,2024-03-15,2026-09-30,30,Sinopec Corp,90,2025-01-15,
+PRJ002,Thames Valley Food Processing Plant,United Kingdom,Europe,Food & Beverage,Grassroots,Planning,25000,tonnes/year,45,2025-06-01,2026-03-01,9,Tesco Manufacturing,75,2025-01-14,Short duration for UK - verify
+PRJ003,São Paulo Pharmaceutical Facility,Brazil,South America,Pharmaceuticals,Grassroots,Announced,15000,kg/year,180,01/15/2025,12/20/2027,35,Novartis Brazil,85,2025-01-13,
+PRJ004,Shanghai Chemical Complex,China,Asia,Petrochemicals,Grassroots,Under Construction,800000,MT/year,1200,2023-05-20,2025-11-30,30,CNPC,95,2025-01-15,
+PRJ005,Manchester Steel Plant Modernization,United Kingdom,Europe,Metals & Minerals,Modernization,Planning,,tonnes/year,65,2025-04-01,2026-10-01,18,British Steel Ltd,70,2025-01-12,Missing capacity
+PRJ006,Beijing Refinery Unit,China,Asia,Petroleum Refining,Grassroots,Planning,120000,bbl/day,75,2025-08-01,2026-09-30,13,PetroChina,80,2025-01-15,Below threshold - review
+PRJ007,Mumbai Power Generation,India,Asia,Power & Utilities,Grassroots,Under Construction,500,MW,420,2024-11-01,2027-05-30,30,Tata Power,90,2025-01-10,
+PRJ008,Berlin Food & Bev Expansion,Germany,Europe,Food & Beverage,Expansion,Planning,40000,liters/year,28,2025-05-15,2026-08-15,15,Nestle Germany,80,2025-01-14,
+PRJ009,Shenzhen Electronics Manufacturing,China,Asia,Electronics,Grassroots,Feasability Study,150000,units/year,95,2026-01-01,2027-06-30,18,Foxconn,60,2025-01-13,
+PRJ010,Houston Petrochemical Cracker,United States,North America,Petrochemicals,Grassroots,Planning,1000000,pounds/year,1800,2025-10-01,2028-12-31,39,ExxonMobil,85,2025-01-11,
+PRJ011,Guangzhou Auto Plant,China,Asia,Automotive,Grassroots,Under Construction,300000,vehicles/year,650,2024-06-15,2024-03-20,ERROR,BYD Auto,95,2025-01-14,Date error detected
+PRJ012,London Pharmaceutical R&D,United Kingdom,Europe,Pharmaceuticals,Grassroots,Announced,5000,kg/year,220,2025-03-01,2028-09-30,42,GlaxoSmithKline,75,2025-01-10,
+PRJ013,Chongqing Chemical Plant,China,Asia,Petrochemicals,Grassroots,Planning,600000,tonnes/year,85,2025-07-01,2026-05-30,10,Sinochem,70,2025-01-15,Low investment ratio - verify
+PRJ014,Melbourne Food Processing,Australia,Oceania,Food & Beverage,Expansion,Under Construction,18000,tonnes/year,32,2024-09-01,2025-12-31,15,Goodman Fielder,90,2025-01-09,
+PRJ015,Osaka Semiconductor Fab,Japan,Asia,Electronics,Grassroots,Planning,50000,wafers/month,3500,2026-02-01,2029-08-30,42,Sony Semiconductor,80,2025-01-12,
+PRJ016,Leeds Textile Mill Upgrade,United Kingdom,Europe,Textiles,Modernization,Planning,12000,tonnes/year,15,2025-05-01,2025-11-30,6,Yorkshire Textiles,85,2025-01-11,Very short timeline
+PRJ017,Tianjin Steel Complex,China,Asia,Metals & Minerals,Grassroots,Announced,2000000,tonnes/year,-150,2025-09-01,2028-03-31,30,Hebei Iron & Steel,70,2025-01-13,NEGATIVE INVESTMENT ERROR
+PRJ018,Dubai Refinery Expansion,UAE,Middle East,Petroleum Refining,Expansion,Under Construction,200000,bbl/day,950,2024-02-15,2026-12-31,34,ENOC,95,2025-01-10,
+PRJ019,Bristol Aerospace Component,United Kingdom,Europe,Aerospace,Grassroots,Feasability Study,8000,components/year,125,2026-06-01,2028-12-31,30,Rolls-Royce,65,2025-01-14,
+PRJ020,Xi'an Food Processing Hub,China,Asia,Food & Beverage,Grassroots,Planning,80000,tonnes/year,18,2025-04-15,2025-10-30,6,COFCO Group,80,2025-01-15,Under threshold - requires review
+PRJ021,Stockholm Battery Plant,Sweden,Europe,Electronics,Grassroots,Announced,50,GWh/year,2800,2025-11-01,2029-06-30,43,Northvolt AB,85,2025-01-08,
+PRJ022,Wuhan Pharmaceutical API,China,Asia,Pharmaceuticals,Expansion,Under Construction,25000,kg/year,145,2024-08-01,2026-02-28,18,WuXi PharmaTech,90,2025-01-12,
+PRJ023,Birmingham Auto Component,United Kingdom,Europe,Automotive,Grassroots,Planning,150000,units/year,55,2025-07-15,2027-01-15,18,Jaguar Land Rover,75,2025-01-11,
+PRJ024,Dalian Port Expansion,China,Asia,Transportation,Expansion,Under Construction,,TEU/year,420,2023-10-01,2025-06-30,20,COSCO Shipping,95,2025-01-10,Missing capacity data
+PRJ025,Montreal Pulp & Paper Mill,Canada,North America,Pulp & Paper,Modernization,Planning,450000,tonnes/year,180,2025-08-01,2027-02-28,18,Resolute Forest,80,2025-01-09,
+PRJ026,Hangzhou Solar Panel Facility,China,Asia,Power & Utilities,Grassroots,Under Construction,5000,MW capacity,380,2024-05-15,2026-11-30,30,Trina Solar,90,2025-01-14,
+PRJ027,Edinburgh Distillery Expansion,United Kingdom,Europe,Food & Beverage,Expansion,Planning,5000000,liters/year,42,2025-09-01,2027-03-31,18,Diageo Scotland,85,2025-01-10,
+PRJ028,Nanjing Textile Complex,China,Asia,Textiles,Grassroots,Feasability Study,100000,tonnes/year,65,2024-12-01,2026-06-30,18,Hengli Group,60,2025-01-13,Start date in past but status is feasibility
+PRJ029,Glasgow Wind Farm,United Kingdom,Europe,Power & Utilities,Grassroots,Under Construction,250,MW,310,2024-07-01,2026-09-30,27,SSE Renewables,95,2025-01-11,
+PRJ030,Qingdao Chemical Storage,China,Asia,Petrochemicals,Grassroots,Planning,200000,cubic meters,55,2025-10-01,2026-12-31,14,CNOOC Gas,75,2025-01-12,Duration acceptable for storage facility
